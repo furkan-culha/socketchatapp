@@ -51,7 +51,7 @@ Socket.io kullanılarak geliştirilmiş, oda (room) tabanlı gerçek zamanlı me
 ### 1. Repoyu klonla
 
 ```bash
-git clone https://github.com/kullanici-adin/repo-adi.git
+git clone https://github.com/furkan-culha/repo-adi.git
 cd repo-adi
 ```
 
